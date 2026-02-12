@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayane Web Studio</title>
+  <meta name="description" content="GitHubで管理・公開できるシンプルなポートフォリオサイト">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+  <header class="container reveal">
+    <p class="badge">GitHub Managed Website</p>
+    <h1>Ayane Web Studio</h1>
+    <p class="lead">
+      このサイトは静的ファイルのみで作成しているため、GitHubでバージョン管理しながらGitHub Pagesで公開できます。
+    </p>
+    <a class="btn" href="#projects">プロジェクトを見る</a>
+  </header>
+
+  <main class="container">
+    <section id="projects" class="reveal">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>CPU Design Notes</h3>
+          <p>RTL設計や検証メモを集約した技術ログ。</p>
+        </article>
+        <article class="card">
+          <h3>Data Visualization</h3>
+          <p>解析結果をグラフ化し、再現手順も共有。</p>
+        </article>
+        <article class="card">
+          <h3>App Prototypes</h3>
+          <p>アイデア検証用の軽量プロトタイプを公開。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2>About</h2>
+      <p>
+        HTML/CSS/JavaScriptの最小構成で、誰でも更新しやすい形を優先しています。
+        リポジトリにpushするだけで自動デプロイされる設定を同梱しています。
+      </p>
+    </section>
+  </main>
+
+  <footer class="container reveal">
+    <small>&copy; <span id="year"></span> Ayane. Built with GitHub Pages.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
